@@ -78,19 +78,19 @@ shows the use of each bit of attribute memory
 | 14/$0E   | light gray (dark white)  |
 | 15/$0F   | white                    |
 
-Bit 4 selects the flash attribute, causing the character in
+**Bit 4** selects the flash attribute, causing the character in
 the corresponding character position to blink at the rate specified
 in bit 5 of internal register 24/$18.
 
-Bit 5 selects the underline attribute, but the line can be moved to any
+**Bit 5** selects the underline attribute, but the line can be moved to any
 scan line of the character position.
 
-Bit 6 controls the reverse attribute,
+**Bit 6** controls the reverse attribute,
 which reverses the foreground and background pixels of the
 character pattern. However, this attribute isn't used by the 128,
 which instead has reversed character patterns as part of the standard character sets.
 
-Finally, bit 7 selects which of the two character sets will be used. The VIC allows only one of the two
+Finally, **bit 7** selects which of the two character sets will be used. The VIC allows only one of the two
 character sets to be used at any one time, but the VDC allows
 ju to select the character set independently for each character
 position.
@@ -104,5 +104,5 @@ both locations follows.
 
 | Address       | Description                  |
 | ------------- | ---------------------------- |
-| 54784/$D600   | VDC address/status register  |
-| 54785/$D601   | VDC data register            |
+| [54784/$D600](D600)   | VDC address/status register  |
+| [54785/$D601](D601)  | VDC data register            |
